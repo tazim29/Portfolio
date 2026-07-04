@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .bg-line-grid {
+    background-size: 32px 32px;
+    background-image: 
+      linear-gradient(to right, rgba(0, 0, 0, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.06) 1px, transparent 1px);
+    background-color: #fcfbf7; /* Warm comic book off-white paper */
+  }
+
+  /* Neo-brutalist shadows and interactive states */
+  .neo-shadow-black {
+    box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+  }
+  
+  .neo-shadow-black-lg {
+    box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+  }
+
+  .neo-shadow-black-sm {
+    box-shadow: 2px 2px 0px 0px rgba(0,0,0,1);
+  }
+
+  .neo-shadow-primary {
+    box-shadow: 4px 4px 0px 0px var(--color-cyan-400);
+  }
+
+  .neo-shadow-hover {
+    transition: all 0.15s ease-in-out;
+  }
+
+  .neo-shadow-hover:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px 0px rgba(0,0,0,1);
+  }
+
+  .neo-shadow-hover:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px 0px rgba(0,0,0,1);
+  }
+}
+
+/* Custom scrollbar matching Neo-brutalist style */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f0ea;
+  border-left: 3px solid #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #facc15; /* yellow-400 */
+  border: 3px solid #000;
+  border-radius: 0px;
+}
+
